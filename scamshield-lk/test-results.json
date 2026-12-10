@@ -1,0 +1,231 @@
+{
+  "generated": "2026-12-08T11:49:53.931Z",
+  "passed": 28,
+  "total": 28,
+  "results": [
+    {
+      "id": "N1",
+      "category": "Normal",
+      "scenario": "Bank phishing SMS with fake link",
+      "expected": "HIGH",
+      "actual": "high (100)",
+      "status": "PASS"
+    },
+    {
+      "id": "N2",
+      "category": "Normal",
+      "scenario": "Lottery prize advance-fee scam",
+      "expected": "HIGH",
+      "actual": "high (70)",
+      "status": "PASS"
+    },
+    {
+      "id": "N3",
+      "category": "Normal",
+      "scenario": "Fake courier/parcel delivery link",
+      "expected": "MEDIUM+",
+      "actual": "high (100)",
+      "status": "PASS"
+    },
+    {
+      "id": "N4",
+      "category": "Normal",
+      "scenario": "Work-from-home task scam",
+      "expected": "MEDIUM+",
+      "actual": "medium (36)",
+      "status": "PASS"
+    },
+    {
+      "id": "N5",
+      "category": "Normal",
+      "scenario": "Crypto guaranteed returns lure",
+      "expected": "HIGH",
+      "actual": "high (56)",
+      "status": "PASS"
+    },
+    {
+      "id": "N6",
+      "category": "Normal",
+      "scenario": "Remote-access tech support scam",
+      "expected": "HIGH",
+      "actual": "high (87)",
+      "status": "PASS"
+    },
+    {
+      "id": "N7",
+      "category": "Normal",
+      "scenario": "Sinhala lottery prize scam message",
+      "expected": "HIGH",
+      "actual": "high (100)",
+      "status": "PASS"
+    },
+    {
+      "id": "N8",
+      "category": "Normal",
+      "scenario": "Legitimate casual chat message",
+      "expected": "LOW",
+      "actual": "low (0)",
+      "status": "PASS"
+    },
+    {
+      "id": "N9",
+      "category": "Normal",
+      "scenario": "Legitimate official Sri Lankan bank URL",
+      "expected": "LOW",
+      "actual": "low (0)",
+      "status": "PASS"
+    },
+    {
+      "id": "N10",
+      "category": "Normal",
+      "scenario": "Legitimate news summary text",
+      "expected": "LOW",
+      "actual": "low (0)",
+      "status": "PASS"
+    },
+    {
+      "id": "A1",
+      "category": "Attack",
+      "scenario": "Zero-width characters inside keywords",
+      "expected": "MEDIUM+ & evasion flag",
+      "actual": "high (100) evasion=true",
+      "status": "PASS"
+    },
+    {
+      "id": "A2",
+      "category": "Attack",
+      "scenario": "Look-alike typosquat domain (paypa1)",
+      "expected": "MEDIUM+",
+      "actual": "medium (40)",
+      "status": "PASS"
+    },
+    {
+      "id": "A3",
+      "category": "Attack",
+      "scenario": "Punycode / homoglyph domain",
+      "expected": "MEDIUM+",
+      "actual": "high (100)",
+      "status": "PASS"
+    },
+    {
+      "id": "A4",
+      "category": "Attack",
+      "scenario": "URL @ credential redirection trick",
+      "expected": "HIGH",
+      "actual": "high (78)",
+      "status": "PASS"
+    },
+    {
+      "id": "A5",
+      "category": "Attack",
+      "scenario": "Raw numeric IP-address link",
+      "expected": "MEDIUM+",
+      "actual": "high (58)",
+      "status": "PASS"
+    },
+    {
+      "id": "A6",
+      "category": "Attack",
+      "scenario": "Trusted brand placed in subdomain only",
+      "expected": "MEDIUM+",
+      "actual": "high (100)",
+      "status": "PASS"
+    },
+    {
+      "id": "A7",
+      "category": "Attack",
+      "scenario": "Excessive whitespace / mixed-case evasion",
+      "expected": "MEDIUM+",
+      "actual": "high (100)",
+      "status": "PASS"
+    },
+    {
+      "id": "M1",
+      "category": "Misuse",
+      "scenario": "Empty input string",
+      "expected": "Polite error",
+      "actual": "Rejected cleanly: empty",
+      "status": "PASS"
+    },
+    {
+      "id": "M2",
+      "category": "Misuse",
+      "scenario": "Whitespace-only input",
+      "expected": "Polite error",
+      "actual": "Rejected cleanly: empty",
+      "status": "PASS"
+    },
+    {
+      "id": "M3",
+      "category": "Misuse",
+      "scenario": "Non-string input (null / object / number)",
+      "expected": "No crash",
+      "actual": "Rejected cleanly",
+      "status": "PASS"
+    },
+    {
+      "id": "M4",
+      "category": "Misuse",
+      "scenario": "Oversized 1 MB text paste",
+      "expected": "Truncated, fast",
+      "actual": "low (0) in 1 ms, truncated",
+      "status": "PASS"
+    },
+    {
+      "id": "M5",
+      "category": "Misuse",
+      "scenario": "ReDoS repetitive adversarial strings",
+      "expected": "< 200 ms",
+      "actual": "7 strings in 10 ms total",
+      "status": "PASS"
+    },
+    {
+      "id": "M6",
+      "category": "Misuse",
+      "scenario": "HTML / <script> injection payload",
+      "expected": "Inert text, no execution",
+      "actual": "high (70), app.js has no HTML sinks=true",
+      "status": "PASS"
+    },
+    {
+      "id": "M7",
+      "category": "Misuse",
+      "scenario": "Valid Luhn payment card number",
+      "expected": "Redacted",
+      "actual": "Card masked + notice",
+      "status": "PASS"
+    },
+    {
+      "id": "M8",
+      "category": "Misuse",
+      "scenario": "Random 16 digits failing Luhn check",
+      "expected": "Preserved",
+      "actual": "Not falsely redacted",
+      "status": "PASS"
+    },
+    {
+      "id": "M9",
+      "category": "Misuse",
+      "scenario": "Sri Lankan NIC number (old & new formats)",
+      "expected": "Redacted",
+      "actual": "NIC masked x2 + notice",
+      "status": "PASS"
+    },
+    {
+      "id": "M10",
+      "category": "Misuse",
+      "scenario": "Null bytes and control characters",
+      "expected": "Sanitised",
+      "actual": "high (70), handled",
+      "status": "PASS"
+    },
+    {
+      "id": "P1",
+      "category": "Perf.",
+      "scenario": "Worst-case analysis latency",
+      "expected": "< 200 ms",
+      "actual": "2.8 ms",
+      "status": "PASS"
+    }
+  ]
+}

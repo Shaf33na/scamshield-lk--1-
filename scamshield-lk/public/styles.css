@@ -1,0 +1,30 @@
+:root{--bg:#fff;--fg:#14202b;--muted:#4a5866;--card:#f3f6f9;--line:#8a97a4;--primary:#0b4f8a;--primary-fg:#fff;
+--high:#8f1111;--high-bg:#fdecec;--med:#7a4a00;--med-bg:#fff3d9;--low:#0f5a2c;--low-bg:#e6f6ec}
+@media (prefers-color-scheme:dark){:root{--bg:#10171e;--fg:#eef3f7;--muted:#b4c0cb;--card:#18222c;--line:#6f7f8e;--primary:#7cc0ff;--primary-fg:#08233b;
+--high:#ffb3b3;--high-bg:#3a1414;--med:#ffd98a;--med-bg:#3a2a08;--low:#9be3b4;--low-bg:#0f2d1b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 "Noto Sans Sinhala","Iskoola Pota",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+h1{font-size:1.6rem;margin:.3em 0}
+.tagline{color:var(--muted);margin-top:0}
+.label{display:block;font-weight:700;margin:16px 0 6px}
+textarea{width:100%;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:10px;padding:12px;min-height:160px;resize:vertical}
+textarea:focus,.btn:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+.privacy{font-size:.95rem;color:var(--muted);margin:8px 0 14px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.btn{min-height:48px;min-width:48px;padding:10px 18px;font:inherit;font-weight:700;border-radius:10px;border:2px solid var(--primary);background:transparent;color:var(--primary);cursor:pointer}
+.btn.primary{background:var(--primary);color:var(--primary-fg)}
+.btn.ghost{border-color:var(--line);color:var(--fg)}
+.result{margin-top:22px;border:3px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
+.result.high{border-color:var(--high);background:var(--high-bg)}
+.result.medium{border-color:var(--med);background:var(--med-bg)}
+.result.low{border-color:var(--low);background:var(--low-bg)}
+.verdict{font-size:1.5rem;font-weight:800;margin:0 0 4px}
+.high .verdict{color:var(--high)}.medium .verdict{color:var(--med)}.low .verdict{color:var(--low)}
+.result h2{font-size:1.1rem;margin:18px 0 6px}
+.result ol,.result ul{padding-left:1.3em;margin:6px 0}
+.result li{margin:8px 0}
+.notice{font-size:.95rem;border-left:4px solid var(--line);padding-left:10px;margin:12px 0}
+.host{font-family:ui-monospace,Consolas,monospace;font-size:.9em;word-break:break-all}
+.foot{margin-top:28px;font-size:.9rem;color:var(--muted)}

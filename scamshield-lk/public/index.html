@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="color-scheme" content="light dark">
+<title>ScamShield LK</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <h1 id="title">ScamShield LK</h1>
+    <button id="langBtn" class="btn ghost" type="button" aria-label="Switch language">සිංහල</button>
+  </header>
+  <p id="tagline" class="tagline"></p>
+
+  <label id="inputLabel" for="msg" class="label"></label>
+  <textarea id="msg" rows="7" maxlength="5000" autocomplete="off" spellcheck="false"></textarea>
+  <p id="privacy" class="privacy" role="note"></p>
+
+  <div class="row">
+    <button id="checkBtn" class="btn primary" type="button"></button>
+    <button id="exampleBtn" class="btn" type="button"></button>
+    <button id="clearBtn" class="btn ghost" type="button"></button>
+  </div>
+
+  <section id="result" class="result" aria-live="polite" aria-atomic="true" hidden></section>
+
+  <footer class="foot"><p id="limit"></p></footer>
+</main>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
